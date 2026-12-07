@@ -28,5 +28,3 @@ printf '2+3*4\n(2+3)*4\nEOI\n' | ./build/expression-calculator
 # 힙: i문자로 삽입, d로 최댓값 삭제, e로 입력 종료 후 출력
 printf 'iA iC iB d e\n' | ./build/heap-display
 ```
-
-당시 작성한 과제 코드를 바탕으로 파일 인코딩과 줄바꿈을 UTF-8·LF로 통일.
