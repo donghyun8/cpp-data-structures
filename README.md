@@ -1,4 +1,4 @@
-# C++ Coursework
+# C++ Data Structures
 
 C++ 자료구조 과제 모음.
 
